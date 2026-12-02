@@ -231,6 +231,11 @@ At most 5 files per upload, and 100 MB per request.
 - Mobile app with push notifications (Capacitor)
 - Deployment to a live server
 
+## Author
+
+Built by **Shaik Mohammed Asad** for AAR Technologies.
+
 ## License
 
-Built for AAR Technologies. All rights reserved unless stated otherwise.
+Developed by Shaik Mohammed Asad for AAR Technologies. All rights reserved unless stated otherwise.
+
